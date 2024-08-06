@@ -30,7 +30,7 @@ Framework별로 **[ETRI Docker Hub](https://hub.docker.com/u/cloudbaristaorg) �
 
 - [cm-honeybee](https://github.com/cloud-barista/cm-honeybee): **cm-honeybee-agent docker 이미지 필요 함** / Docker 이미지 기반 실행 가이드 필요 함.   
   [Docker 이미지](https://hub.docker.com/r/cloudbaristaorg/cm-honeybee) 제공   
-  [agenet/docker-compose.yaml](https://github.com/cloud-barista/cm-honeybee/blob/main/agenet/docker-compose.yaml)   
+  [agent/docker-compose.yaml](https://github.com/cloud-barista/cm-honeybee/blob/main/agent/docker-compose.yaml)   
   [server/docker-compose.yaml](https://github.com/cloud-barista/cm-honeybee/blob/main/server/docker-compose.yaml)   
 
 - [cm-cicada](https://github.com/cloud-barista/cm-cicada): Docker 이미지 및 Docker 이미지 기반 실행 가이드 필요 함.   

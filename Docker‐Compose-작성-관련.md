@@ -68,7 +68,8 @@ Framework별로 **[ETRI Docker Hub](https://hub.docker.com/u/cloudbaristaorg) �
 
 ### 최종 docker-compose.yaml
 - 최종 파일 : [docker-compose.yaml](https://github.com/cloud-barista/cm-mayfly/blob/main/conf/docker/docker-compose.yaml)   
-- 배포전 작업 중 : [docker-compose.yaml](https://github.com/MZC-CSC/cm-mayfly/blob/develop/conf/docker/docker-compose.yaml)
+- 배포전 작업 중 : [docker-compose.yaml](https://github.com/MZC-CSC/cm-mayfly/blob/develop/conf/docker/docker-compose.yaml)   
+
 위 [docker-compose.yaml](https://github.com/cloud-barista/cm-mayfly/blob/main/conf/docker/docker-compose.yaml) 파일의 내용을 참고해서 각 프레임워크의 메인테너분들은 **잘 못되었거나 추가**되어야 할 내용들을 [Docker Compose 작성 관련 토론및 취합](https://github.com/cloud-barista/cm-mayfly/issues/17) 이슈 글에 알려 주세요.   
 
 

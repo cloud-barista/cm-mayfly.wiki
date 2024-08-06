@@ -51,7 +51,7 @@ Framework별로 자체 docker 이미지 및 연관된 **docker 이미지 기반 
 
 ### 최종 docker-compose.yaml
 - 최종 파일 : [docker-compose.yaml](https://github.com/cloud-barista/cm-mayfly/blob/main/conf/docker/docker-compose.yaml)   
-위 [docker-compose.yaml](https://github.com/cloud-barista/cm-mayfly/blob/main/conf/docker/docker-compose.yaml) 파일의 내용을 참고해서 각 프레임워크의 메인테너분들은 **잘 못되었거나 추가**되어야 할 내용들을 [Docker Compose 작성 관련 토론 취합](https://github.com/cloud-barista/cm-mayfly/issues/17) 이슈 글에 알려 주세요.   
+위 [docker-compose.yaml](https://github.com/cloud-barista/cm-mayfly/blob/main/conf/docker/docker-compose.yaml) 파일의 내용을 참고해서 각 프레임워크의 메인테너분들은 **잘 못되었거나 추가**되어야 할 내용들을 [Docker Compose 작성 관련 토론및 취합](https://github.com/cloud-barista/cm-mayfly/issues/17) 이슈 글에 알려 주세요.   
 
 
 ---
@@ -62,7 +62,8 @@ Framework별로 자체 docker 이미지 및 연관된 **docker 이미지 기반 
 최종 파일 : [docker-compose.yaml](https://github.com/cloud-barista/cm-mayfly/blob/main/conf/docker/docker-compose.yaml)
 
 ### 2. 로드맵
-- 1차 취합 ( ~ 8월 첫째주)
+- 1차 취합 ( ~ 8월 첫째주)   
+    [Docker Compose 작성 관련 토론및 취합](https://github.com/cloud-barista/cm-mayfly/issues/17)
     - 각 Framework에서 dockerfile 및 docker 이미지 제공 시점 공지
     - 각 framework에서 설정 가이드 제공 시점 공지
     - cm-mayfly에서 각 framework 제공 일정에 따라 docker-compose 파일 보완. (환경변수, 선행 framework 등)

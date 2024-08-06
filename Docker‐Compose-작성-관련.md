@@ -14,7 +14,7 @@
 ```
 
 ### 각 Framework별 현황
-Framework별로 자체 docker 이미지 및 연관된 **docker 이미지 기반 실행 가이드** 필요 함.     
+Framework별로 **[ETRI Docker Hub](https://hub.docker.com/u/cloudbaristaorg) 기반 Docker 이미지와 연계된 Docker 이미지(예:MySQL) 기반으로 구동하는 방법**에 대한 가이드(README) 필요 함.  
 
 - [cb-spider](https://github.com/cloud-barista/cb-spider): [이미지](https://hub.docker.com/r/cloudbaristaorg/cb-spider) 및 [가이드](https://github.com/cloud-barista/cb-spider/wiki/Docker-based-Start-Guide) 제공 중
 - [cb-tumblebug](https://github.com/cloud-barista/cb-tumblebug): [이미지](https://hub.docker.com/r/cloudbaristaorg/cb-tumblebug) 및 가이드 제공 중

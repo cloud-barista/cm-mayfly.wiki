@@ -1,0 +1,65 @@
+## Cloud Migrator configuration with docker-compose
+
+
+```
+- 각 Framework에서 제공하는 docker 정보 기반으로 Docker-Compose를 구성 및 테스트
+```
+
+### 각 Framework docker 현황
+Framework별로 자체 docker 이미지 및 연관된 **docker 이미지 기반 실행 가이드** 필요 함.     
+
+- [cb-spider](https://github.com/cloud-barista/cb-spider): [이미지](https://hub.docker.com/r/cloudbaristaorg/cb-spider) 및 [가이드](https://github.com/cloud-barista/cb-spider/wiki/Docker-based-Start-Guide) 제공 중
+- [cb-tumblebug](https://github.com/cloud-barista/cb-tumblebug): [이미지](https://hub.docker.com/r/cloudbaristaorg/cb-tumblebug) 및 가이드 제공 중
+- cm-beetle: Docker 이미지 기반 실행 가이드 필요 함.
+  [이미지](https://hub.docker.com/r/cloudbaristaorg/cb-beetle) 제공
+- cm-butterfly: Docker 이미지 기반 실행 가이드 필요 함.   
+  [이미지](https://hub.docker.com/r/cloudbaristaorg/cm-butterfly) 제공
+- cm-honeybee: Docker 이미지 기반 실행 가이드 필요 함.   
+  [이미지](https://hub.docker.com/r/cloudbaristaorg/cm-honeybee) 제공   
+  cm-honeybee-agent docker 이미지 필요
+- cm-cicada: Docker 이미지 및 Docker 이미지 기반 실행 가이드 필요 함.
+  [이미지](https://hub.docker.com/r/cloudbaristaorg/cm-cicada) 제공   
+  airflow-server docker 이미지 필요
+- cm-grasshopper: 
+  [이미지](https://hub.docker.com/r/cloudbaristaorg/cm-grasshopper) 제공   
+- cm-ant: Docker 이미지 기반 실행 가이드 필요 함.
+  [이미지](https://hub.docker.com/r/cloudbaristaorg/cm-ant) 제공   
+- cm-damselfly: Docker 이미지 및 Docker 이미지 기반 실행 가이드 필요 함.
+- cm-centipede: Docker 이미지 및 Docker 이미지 기반 실행 가이드 필요 함.
+
+
+
+### 현재 상황
+- 대부분의 Docker 이미지는 제공되고 있으며 제공되는 자체 docker-compose나 쉘 스크립트 기반으로 분석하면서 Docker-Compose 작성 중
+
+   
+### 제안사항
+- 빠른 시일 내에 **Docker 이미지 및 Docker 이미지 기반 실행 Guide 제공** 필요
+- cb-tumblebug처럼 PR(커밋) 단위의 edge 버전 Docker 이미지 제공 (Git Actions로 대다수는 적용되어 있음)   
+  (예시) [continuous-integration.yaml](https://github.com/cloud-barista/cb-tumblebug/blob/main/.github/workflows/continuous-integration.yaml) / 
+[continuous-delivery.yaml](https://github.com/cloud-barista/cb-tumblebug/blob/main/.github/workflows/continuous-delivery.yaml)
+
+
+### 최종 docker-compose.yaml
+최종 파일 : [docker-compose.yaml](https://github.com/cloud-barista/cm-mayfly/blob/main/conf/docker/docker-compose.yaml)   
+위 [docker-compose.yaml](https://github.com/cloud-barista/cm-mayfly/blob/main/conf/docker/docker-compose.yaml) 파일의 내용을 참고해서 각 프레임워크의 메인테너분들은 **잘 못되었거나 추가**되어야 할 내용들을 알려 주세요.
+
+---
+### 1. Docker-Compose 관리 개요
+- 각 Framework별로 자체 docker 이미지 및 연관된 **docker 이미지 기반 실행 가이드**를 제공한다.
+- 메가존에서 각 Framework에서 제공된 가이드 기반으로 docker-compose를 작성하며, 메인테너분들은 **잘 못되었거나 추가**되어야 할 내용들을 알려 주세요.
+- 완성된 [docker-compose.yaml](https://github.com/cloud-barista/cm-mayfly/blob/main/conf/docker/docker-compose.yaml) 기반으로 readyz api로 1차 테스트를 진행하며, 각 Framework의 변경에 따른 Docker-Compose 변경이 필요할 때 메인테너 분들은 변경 사항을 알려 주세요.      
+최종 파일 : [docker-compose.yaml](https://github.com/cloud-barista/cm-mayfly/blob/main/conf/docker/docker-compose.yaml)
+
+### 2. 로드맵
+- 1차 취합 ( ~ 8월 첫째주)
+    - 각 Framework에서 dockerfile 및 docker 이미지 제공 시점 공지
+    - 각 framework에서 설정 가이드 제공 시점 공지
+    - admin cli에서 각 framework 제공 일정에 따라 docker-compose 파일 보완. (환경변수, 선행 framework 등)
+
+- 1차 Test ( admin-cli )
+    - admin cli에서 docker-compose를 실행하여 각 framework 별 readyz 호출하여 OK 확인
+    - failed framework에 대한 보완
+
+- 2차 Test ( 각 Framework )
+    - 1차 Test를 통과한 Framework에 대하여 해당 Framework 담당자가 정상 동작하는지 Check.

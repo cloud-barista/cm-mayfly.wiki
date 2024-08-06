@@ -65,10 +65,10 @@ Framework별로 자체 docker 이미지 및 연관된 **docker 이미지 기반 
 - 1차 취합 ( ~ 8월 첫째주)
     - 각 Framework에서 dockerfile 및 docker 이미지 제공 시점 공지
     - 각 framework에서 설정 가이드 제공 시점 공지
-    - admin cli에서 각 framework 제공 일정에 따라 docker-compose 파일 보완. (환경변수, 선행 framework 등)
+    - cm-mayfly에서 각 framework 제공 일정에 따라 docker-compose 파일 보완. (환경변수, 선행 framework 등)
 
-- 1차 Test ( admin-cli )
-    - admin cli에서 docker-compose를 실행하여 각 framework 별 readyz 호출하여 OK 확인
+- 1차 Test ( cm-mayfly )
+    - cm-mayfly에서 docker-compose를 실행하여 각 framework 별 readyz 호출하여 OK 확인
     - failed framework에 대한 보완
 
 - 2차 Test ( 각 Framework )

@@ -44,8 +44,9 @@ Framework별로 자체 docker 이미지 및 연관된 **docker 이미지 기반 
 
 
 ### 최종 docker-compose.yaml
-최종 파일 : [docker-compose.yaml](https://github.com/cloud-barista/cm-mayfly/blob/main/conf/docker/docker-compose.yaml)   
-위 [docker-compose.yaml](https://github.com/cloud-barista/cm-mayfly/blob/main/conf/docker/docker-compose.yaml) 파일의 내용을 참고해서 각 프레임워크의 메인테너분들은 **잘 못되었거나 추가**되어야 할 내용들을 알려 주세요.
+- 최종 파일 : [docker-compose.yaml](https://github.com/cloud-barista/cm-mayfly/blob/main/conf/docker/docker-compose.yaml)   
+위 [docker-compose.yaml](https://github.com/cloud-barista/cm-mayfly/blob/main/conf/docker/docker-compose.yaml) 파일의 내용을 참고해서 각 프레임워크의 메인테너분들은 **잘 못되었거나 추가**되어야 할 내용들을 [Docker Compose 작성 관련 토론 취합](https://github.com/cloud-barista/cm-mayfly/issues/17) 이슈 글에 알려 주세요.   
+
 
 ---
 ### 1. Docker-Compose 관리 개요

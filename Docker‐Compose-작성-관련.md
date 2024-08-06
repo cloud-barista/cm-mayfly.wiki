@@ -32,8 +32,8 @@ Framework별로 **[ETRI Docker Hub](https://hub.docker.com/u/cloudbaristaorg) �
   [이미지](https://hub.docker.com/r/cloudbaristaorg/cm-grasshopper) 제공   
 - [cm-ant](https://github.com/cloud-barista/cm-ant): Docker 이미지 기반 실행 가이드 필요 함.
   [이미지](https://hub.docker.com/r/cloudbaristaorg/cm-ant) 제공   
-- cm-damselfly: Docker 이미지 및 Docker 이미지 기반 실행 가이드 필요 함.
-- cm-centipede: Docker 이미지 및 Docker 이미지 기반 실행 가이드 필요 함.
+- [cm-damselfly](https://github.com/cloud-barista/cm-damselfly): Docker 이미지 및 Docker 이미지 기반 실행 가이드 필요 함.
+- [cm-centipede](https://github.com/cloud-barista/cm-centipede): Docker 이미지 및 Docker 이미지 기반 실행 가이드 필요 함.
 
 
 

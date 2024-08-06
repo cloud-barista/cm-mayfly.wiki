@@ -16,22 +16,23 @@
 ### 각 Framework별 현황
 Framework별로 **[ETRI Docker Hub](https://hub.docker.com/u/cloudbaristaorg) 기반 Docker 이미지와 연계된 Docker 이미지(예:MySQL) 기반으로 구동하는 방법**에 대한 가이드(README) 필요 함.  
 
-- [cb-spider](https://github.com/cloud-barista/cb-spider): [이미지](https://hub.docker.com/r/cloudbaristaorg/cb-spider) 및 [가이드](https://github.com/cloud-barista/cb-spider/wiki/Docker-based-Start-Guide) 제공 중
-- [cb-tumblebug](https://github.com/cloud-barista/cb-tumblebug): [이미지](https://hub.docker.com/r/cloudbaristaorg/cb-tumblebug) 및 가이드 제공 중
-- [cm-beetle](https://github.com/cloud-barista/cm-beetle): Docker 이미지 기반 실행 [가이드](https://github.com/cloud-barista/cm-beetle/discussions/73) 필요 함.
-  [이미지](https://hub.docker.com/r/cloudbaristaorg/cb-beetle) 제공
+- [cb-spider](https://github.com/cloud-barista/cb-spider): [Docker 이미지](https://hub.docker.com/r/cloudbaristaorg/cb-spider) 및 [가이드](https://github.com/cloud-barista/cb-spider/wiki/Docker-based-Start-Guide) 제공 중
+- [cb-tumblebug](https://github.com/cloud-barista/cb-tumblebug): [Docker 이미지](https://hub.docker.com/r/cloudbaristaorg/cb-tumblebug) 및 [가이드](https://github.com/cloud-barista/cb-tumblebug?tab=readme-ov-file#2-run-cb-tb-and-all-related-components) 제공 중   
+  [docker-compose.yaml](https://github.com/cloud-barista/cb-tumblebug/blob/main/docker-compose.yaml)
+- [cm-beetle](https://github.com/cloud-barista/cm-beetle): Docker 이미지 기반 실행 [가이드](https://github.com/cloud-barista/cm-beetle/discussions/73) 필요 함.   
+  [Docker 이미지](https://hub.docker.com/r/cloudbaristaorg/cb-beetle) 제공
 - [cm-butterfly](https://github.com/cloud-barista/cm-butterfly): Docker 이미지 기반 실행 가이드 필요 함.   
-  [이미지](https://hub.docker.com/r/cloudbaristaorg/cm-butterfly) 제공
+  [Docker 이미지](https://hub.docker.com/r/cloudbaristaorg/cm-butterfly) 제공
 - [cm-honeybee](https://github.com/cloud-barista/cm-honeybee): Docker 이미지 기반 실행 가이드 필요 함.   
-  [이미지](https://hub.docker.com/r/cloudbaristaorg/cm-honeybee) 제공   
+  [Docker 이미지](https://hub.docker.com/r/cloudbaristaorg/cm-honeybee) 제공   
   cm-honeybee-agent docker 이미지 필요
 - [cm-cicada](https://github.com/cloud-barista/cm-cicada): Docker 이미지 및 Docker 이미지 기반 실행 가이드 필요 함.
-  [이미지](https://hub.docker.com/r/cloudbaristaorg/cm-cicada) 제공   
+  [Docker 이미지](https://hub.docker.com/r/cloudbaristaorg/cm-cicada) 제공   
   airflow-server docker 이미지 필요
 - [cm-grasshopper](https://github.com/cloud-barista/cm-grasshopper): 
-  [이미지](https://hub.docker.com/r/cloudbaristaorg/cm-grasshopper) 제공   
+  [Docker 이미지](https://hub.docker.com/r/cloudbaristaorg/cm-grasshopper) 제공   
 - [cm-ant](https://github.com/cloud-barista/cm-ant): Docker 이미지 기반 실행 가이드 필요 함.
-  [이미지](https://hub.docker.com/r/cloudbaristaorg/cm-ant) 제공   
+  [Docker 이미지](https://hub.docker.com/r/cloudbaristaorg/cm-ant) 제공   
 - [cm-damselfly](https://github.com/cloud-barista/cm-damselfly): Docker 이미지 및 Docker 이미지 기반 실행 가이드 필요 함.
 - [cm-centipede](https://github.com/cloud-barista/cm-centipede): Docker 이미지 및 Docker 이미지 기반 실행 가이드 필요 함.
 

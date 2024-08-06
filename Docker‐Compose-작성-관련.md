@@ -12,7 +12,7 @@
 3. 각 Framework 담당자는 2.에서 만들어진 docker-compose.yaml 파일을 보고 함께 보완
 ```
 
-### 각 Framework docker 현황
+### 각 Framework별 현황
 Framework별로 자체 docker 이미지 및 연관된 **docker 이미지 기반 실행 가이드** 필요 함.     
 
 - [cb-spider](https://github.com/cloud-barista/cb-spider): [이미지](https://hub.docker.com/r/cloudbaristaorg/cb-spider) 및 [가이드](https://github.com/cloud-barista/cb-spider/wiki/Docker-based-Start-Guide) 제공 중
@@ -37,13 +37,12 @@ Framework별로 자체 docker 이미지 및 연관된 **docker 이미지 기반 
 
 
 ### 현재 상황
-- 대부분의 Docker 이미지는 제공되고 있으며, 제공되는 자체 docker-compose나 쉘 스크립트 기반으로 분석하면서 Docker-Compose 작성 중임
+- 대부분의 Docker 이미지는 제공되고 있으며, 제공되는 자체 docker-compose나 쉘 스크립트 기반으로 분석하면서 Docker-Compose 작성 중이며,
 - 자체 빌드 방식의 docker-compose나 쉘 스크립트로는 최종 docker-compose 환경 구성에 어려움이 많기에 **[ETRI Docker Hub](https://hub.docker.com/u/cloudbaristaorg) 기반 Docker 이미지와 연계된 Docker 이미지(예:MySQL) 기반으로 구동하는 방법**에 대한 가이드가 필요 함.
    
 ### 제안사항
-- 각 담당 메인테이너 분들은 [ETRI Docker Hub](https://hub.docker.com/u/cloudbaristaorg)에 Docker 이미지를 배포해야 함.   
-  Git Actions로 배포 가능.
-- 빠른 시일 내에 **Docker 이미지 및 Docker 이미지 기반 실행 Guide 제공** 필요
+- 각 담당 메인테이너 분들은 [ETRI Docker Hub](https://hub.docker.com/u/cloudbaristaorg)에 Docker 이미지를 배포해야 함.(Git Actions로 배포 가능.)
+- 빠른 시일 내에 **[ETRI Docker Hub](https://hub.docker.com/u/cloudbaristaorg) 기반 Docker 이미지와 연계된 Docker 이미지(예:MySQL) 기반으로 구동하는 방법**에 대한 가이드 제공 필요
 - cb-tumblebug처럼 PR(커밋) 단위의 edge 버전 Docker 이미지 제공 (이미 대다수 프레임워크는 Git Actions로 적용되어 있음)   
   (예시) [continuous-integration.yaml](https://github.com/cloud-barista/cb-tumblebug/blob/main/.github/workflows/continuous-integration.yaml) / 
 [continuous-delivery.yaml](https://github.com/cloud-barista/cb-tumblebug/blob/main/.github/workflows/continuous-delivery.yaml)

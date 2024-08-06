@@ -2,7 +2,7 @@
 
 
 ```
-1. 각 Framework 담당자는 README 또는 별도의 문서에 ETRI Docker Hub 기반 Docker 이미지와
+1. 각 Framework 담당자는 README(추천) 또는 별도의 문서에 ETRI Docker Hub 기반 Docker 이미지와
    내부에서 사용하는 연계된 Docker 이미지(예:MySQL) 기반으로 구동하는 방법에 대한 가이드를 제공.
    ETRI Docker Hub : https://hub.docker.com/u/cloudbaristaorg
 

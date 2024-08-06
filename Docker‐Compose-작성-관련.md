@@ -30,7 +30,8 @@ Framework별로 자체 docker 이미지 및 연관된 **docker 이미지 기반 
 
 
 ### 현재 상황
-- 대부분의 Docker 이미지는 제공되고 있으며 제공되는 자체 docker-compose나 쉘 스크립트 기반으로 분석하면서 Docker-Compose 작성 중
+- 대부분의 Docker 이미지는 제공되고 있으며, 제공되는 자체 docker-compose나 쉘 스크립트 기반으로 분석하면서 Docker-Compose 작성 중
+- 자체 빌드 방식의 docker-compose나 쉘 스크립트로는 최종 docker-compose 환경 구성에 어려움이 많기에 [ETRI Docker Hub](https://hub.docker.com/u/cloudbaristaorg) 기반으로 구동하는 방법에 대한 가이드가 필요 함.
 
    
 ### 제안사항

@@ -7,7 +7,8 @@
    ETRI Docker Hub : https://hub.docker.com/u/cloudbaristaorg
 
 2. 메가존은 제공된 각 가이드 기반으로 docker-compose.yaml 파일을 구성 및 테스트
-   https://github.com/cloud-barista/cm-mayfly/blob/main/conf/docker/docker-compose.yaml
+   최종 정식 : https://github.com/cloud-barista/cm-mayfly/blob/main/conf/docker/docker-compose.yaml
+   작업 중 : https://github.com/MZC-CSC/cm-mayfly/blob/develop/conf/docker/docker-compose.yaml
 
 3. 각 Framework 담당자는 2.에서 만들어진 docker-compose.yaml 파일을 보고 함께 보완
    토론 및 취합 : https://github.com/cloud-barista/cm-mayfly/issues/17

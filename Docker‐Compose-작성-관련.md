@@ -10,6 +10,7 @@
    https://github.com/cloud-barista/cm-mayfly/blob/main/conf/docker/docker-compose.yaml
 
 3. 각 Framework 담당자는 2.에서 만들어진 docker-compose.yaml 파일을 보고 함께 보완
+   토론 및 취합 : https://github.com/cloud-barista/cm-mayfly/issues/17
 ```
 
 ### 각 Framework별 현황

@@ -38,8 +38,8 @@ Framework별로 자체 docker 이미지 및 연관된 **docker 이미지 기반 
 
 
 ### 현재 상황
-- 대부분의 Docker 이미지는 제공되고 있으며, 제공되는 자체 docker-compose나 쉘 스크립트 기반으로 분석하면서 Docker-Compose 작성 중이며,
-- 자체 빌드 방식의 docker-compose나 쉘 스크립트로는 최종 docker-compose 환경 구성에 어려움이 많기에 **[ETRI Docker Hub](https://hub.docker.com/u/cloudbaristaorg) 기반 Docker 이미지와 연계된 Docker 이미지(예:MySQL) 기반으로 구동하는 방법**에 대한 가이드가 필요 함.
+- 대부분의 Docker 이미지는 제공되고 있으며, 제공되는 자체 docker-compose나 쉘 스크립트가 있어서 해당 정보들 기반으로 분석하면서 Docker-Compose 작성 중이지만,
+- 자체 빌드 방식의 docker-compose나 쉘 스크립트로는 최종 docker-compose 환경 구성에 어려움이 많기에 **[ETRI Docker Hub](https://hub.docker.com/u/cloudbaristaorg) 기반 Docker 이미지와 연계된 Docker 이미지(예:MySQL) 기반으로 구동하는 방법**에 대한 가이드가 필요 함.(가급적 README에 내용 추가)
    
 ### 제안사항
 - 각 담당 메인테이너 분들은 [ETRI Docker Hub](https://hub.docker.com/u/cloudbaristaorg)에 Docker 이미지를 배포해야 함.(Git Actions로 배포 가능.)
@@ -57,9 +57,8 @@ Framework별로 자체 docker 이미지 및 연관된 **docker 이미지 기반 
 ---
 ### 1. Docker-Compose 관리 개요
 - 각 Framework별로 자체 docker 이미지 및 연관된 **docker 이미지 기반 실행 가이드**를 제공한다.
-- 메가존에서 각 Framework에서 제공된 가이드 기반으로 docker-compose를 작성하며, 메인테너분들은 **잘 못되었거나 추가**되어야 할 내용들을 알려 주세요.
-- 완성된 [docker-compose.yaml](https://github.com/cloud-barista/cm-mayfly/blob/main/conf/docker/docker-compose.yaml) 기반으로 readyz api로 1차 테스트를 진행하며, 각 Framework의 변경에 따른 Docker-Compose 변경이 필요할 때 메인테너 분들은 변경 사항을 알려 주세요.      
-최종 파일 : [docker-compose.yaml](https://github.com/cloud-barista/cm-mayfly/blob/main/conf/docker/docker-compose.yaml)
+- 메가존에서 각 Framework에서 제공된 가이드 기반으로 docker-compose를 작성하며, 메인테이너분들은 **잘 못되었거나 추가**되어야 할 내용들을 알려 주세요.
+- 완성된 [docker-compose.yaml](https://github.com/cloud-barista/cm-mayfly/blob/main/conf/docker/docker-compose.yaml) 기반으로 readyz api로 1차 테스트를 진행하며, 각 Framework의 변경에 따른 Docker-Compose 변경이 필요할 때 메인테이너 분들은 변경 사항을 [Docker Compose 작성 관련 토론및 취합](https://github.com/cloud-barista/cm-mayfly/issues/17) 이슈 글에 알려 주세요.      
 
 ### 2. 로드맵
 - 1차 취합 ( ~ 8월 첫째주)   

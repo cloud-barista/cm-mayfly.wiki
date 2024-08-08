@@ -23,8 +23,8 @@ Framework별로 **[ETRI Docker Hub](https://hub.docker.com/u/cloudbaristaorg) �
   [docker-compose.yaml](https://github.com/cloud-barista/cb-tumblebug/blob/main/docker-compose.yaml)
 
 - [cm-beetle](https://github.com/cloud-barista/cm-beetle): [Docker 이미지](https://hub.docker.com/r/cloudbaristaorg/cm-beetle) 및 [Docker 기반 가이드](https://github.com/cloud-barista/cm-beetle/discussions/105) 제공 중   
-  [Docker 이미지](https://hub.docker.com/r/cloudbaristaorg/cm-beetle) 제공 / [일반 실행 가이드](https://github.com/cloud-barista/cm-beetle/discussions/73)   
-  [docker-compose](https://github.com/cloud-barista/cm-beetle/tree/main/deployments/docker-compose)
+  [Docker 이미지](https://hub.docker.com/r/cloudbaristaorg/cm-beetle) 제공 / [일반 실행 가이드](https://github.com/cloud-barista/cm-beetle/discussions/73)
+  / [docker-compose](https://github.com/cloud-barista/cm-beetle/tree/main/deployments/docker-compose)
 
 - [cm-butterfly](https://github.com/cloud-barista/cm-butterfly): Docker 이미지 기반 실행 가이드 필요 함.   
   [Docker 이미지](https://hub.docker.com/r/cloudbaristaorg/cm-butterfly) 제공
@@ -41,9 +41,10 @@ Framework별로 **[ETRI Docker Hub](https://hub.docker.com/u/cloudbaristaorg) �
   [docker-compose.yaml](https://github.com/cloud-barista/cm-cicada/blob/main/docker-compose.yaml)   
   [_airflow/docker-compose.yml](https://github.com/cloud-barista/cm-cicada/blob/main/_airflow/docker-compose.yml)
 
-- [cm-grasshopper](https://github.com/cloud-barista/cm-grasshopper): Docker 이미지 기반 실행 가이드 필요 함. 
+- [cm-grasshopper](https://github.com/cloud-barista/cm-grasshopper): Docker 이미지 기반 실행 가이드 필요 함.  
   [Docker 이미지](https://hub.docker.com/r/cloudbaristaorg/cm-grasshopper) 제공   
-  [docker-compose.yaml](https://github.com/cloud-barista/cm-grasshopper/blob/main/docker-compose.yaml)
+  [docker-compose.yaml](https://github.com/cloud-barista/cm-grasshopper/blob/main/docker-compose.yaml)   
+  *실행시 out of memory 에러 발생* - [이슈#17](https://github.com/cloud-barista/cm-mayfly/issues/17#issuecomment-2275017535)   
 
 - [cm-ant](https://github.com/cloud-barista/cm-ant): Docker 이미지 기반 실행 가이드 필요 함.   
   [Docker 이미지](https://hub.docker.com/r/cloudbaristaorg/cm-ant) 제공   

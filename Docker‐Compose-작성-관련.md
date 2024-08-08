@@ -22,8 +22,9 @@ Framework별로 **[ETRI Docker Hub](https://hub.docker.com/u/cloudbaristaorg) �
 - [cb-tumblebug](https://github.com/cloud-barista/cb-tumblebug): [Docker 이미지](https://hub.docker.com/r/cloudbaristaorg/cb-tumblebug) 및 [가이드](https://github.com/cloud-barista/cb-tumblebug?tab=readme-ov-file#2-run-cb-tb-and-all-related-components) 제공 중   
   [docker-compose.yaml](https://github.com/cloud-barista/cb-tumblebug/blob/main/docker-compose.yaml)
 
-- [cm-beetle](https://github.com/cloud-barista/cm-beetle): Docker 이미지 기반 실행 가이드 필요 함.   
-  [Docker 이미지](https://hub.docker.com/r/cloudbaristaorg/cm-beetle) 제공 / [일반 실행 가이드](https://github.com/cloud-barista/cm-beetle/discussions/73)
+- [cm-beetle](https://github.com/cloud-barista/cm-beetle): [Docker 이미지](https://hub.docker.com/r/cloudbaristaorg/cm-beetle) 및 [Docker 기반 가이드](https://github.com/cloud-barista/cm-beetle/discussions/105) 제공 중   
+  [Docker 이미지](https://hub.docker.com/r/cloudbaristaorg/cm-beetle) 제공 / [일반 실행 가이드](https://github.com/cloud-barista/cm-beetle/discussions/73)   
+  [docker-compose](https://github.com/cloud-barista/cm-beetle/tree/main/deployments/docker-compose)
 
 - [cm-butterfly](https://github.com/cloud-barista/cm-butterfly): Docker 이미지 기반 실행 가이드 필요 함.   
   [Docker 이미지](https://hub.docker.com/r/cloudbaristaorg/cm-butterfly) 제공

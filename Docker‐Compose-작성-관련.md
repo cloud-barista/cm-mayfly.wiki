@@ -30,25 +30,20 @@ Framework별로 **[ETRI Docker Hub](https://hub.docker.com/u/cloudbaristaorg) �
   [Docker 이미지](https://hub.docker.com/r/cloudbaristaorg/cm-butterfly) 제공
   / [docker-compose.yaml](https://github.com/cloud-barista/cm-butterfly/blob/main/docker-compose.yaml)
 
-- [cm-honeybee](https://github.com/cloud-barista/cm-honeybee): **cm-honeybee-agent docker 이미지 필요 함** / Docker 이미지 기반 실행 가이드 필요 함.   
+- [cm-honeybee](https://github.com/cloud-barista/cm-honeybee): [Docker 이미지](https://hub.docker.com/r/cloudbaristaorg/cm-honeybee) 기반 실행 가이드 필요 함.   
   [Docker 이미지](https://hub.docker.com/r/cloudbaristaorg/cm-honeybee) 제공   
   [server/docker-compose.yaml](https://github.com/cloud-barista/cm-honeybee/blob/main/server/docker-compose.yaml)   
-  [agent/docker-compose.yaml](https://github.com/cloud-barista/cm-honeybee/blob/main/agent/docker-compose.yaml)   
-  *✻ EC2에서 빌드 에러 발생* - [이슈#17](https://github.com/cloud-barista/cm-mayfly/issues/17#issuecomment-2270525756)   
 
-
-- [cm-cicada](https://github.com/cloud-barista/cm-cicada): Docker 이미지 및 Docker 이미지 기반 실행 가이드 필요 함.   
+- [cm-cicada](https://github.com/cloud-barista/cm-cicada): [Docker 이미지](https://hub.docker.com/r/cloudbaristaorg/cm-cicada) 기반 실행 가이드 필요 함.   
   [Docker 이미지](https://hub.docker.com/r/cloudbaristaorg/cm-cicada) 제공   
-  **airflow-server docker 이미지 필요함.**   
   [docker-compose.yaml](https://github.com/cloud-barista/cm-cicada/blob/main/docker-compose.yaml)   
   [_airflow/docker-compose.yml](https://github.com/cloud-barista/cm-cicada/blob/main/_airflow/docker-compose.yml)
 
-- [cm-grasshopper](https://github.com/cloud-barista/cm-grasshopper): Docker 이미지 기반 실행 가이드 필요 함.  
+- [cm-grasshopper](https://github.com/cloud-barista/cm-grasshopper): [Docker 이미지](https://hub.docker.com/r/cloudbaristaorg/cm-grasshopper) 기반 실행 가이드 필요 함.  
   [Docker 이미지](https://hub.docker.com/r/cloudbaristaorg/cm-grasshopper) 제공   
   [docker-compose.yaml](https://github.com/cloud-barista/cm-grasshopper/blob/main/docker-compose.yaml)   
-  *✻ 실행시 out of memory 에러 발생* - [이슈#17](https://github.com/cloud-barista/cm-mayfly/issues/17#issuecomment-2275017535)   
 
-- [cm-ant](https://github.com/cloud-barista/cm-ant): Docker 이미지 기반 실행 가이드 필요 함.   
+- [cm-ant](https://github.com/cloud-barista/cm-ant): [Docker 이미지](https://hub.docker.com/r/cloudbaristaorg/cm-ant) 기반 실행 가이드 필요 함.   
   [Docker 이미지](https://hub.docker.com/r/cloudbaristaorg/cm-ant) 제공   
   [docker-compose.yaml](https://github.com/cloud-barista/cm-ant/blob/main/docker-compose.yaml)
 
